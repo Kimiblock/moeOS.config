@@ -75,8 +75,8 @@ pref("widget.use-xdg-desktop-portal.mime-handler", 1, locked);
 pref("widget.use-xdg-desktop-portal.file-picker", 1, locked);
 pref("widget.use-xdg-desktop-portal.location", 1, locked);
 
-// Touchpad Overscroll
-pref("apz.overscroll.enabled", true);
+// Touchpad Overscroll causes stuttering
+pref("apz.overscroll.enabled", false);
 
 // Enforce security when dealing with SameSite=None
 pref("network.cookie.sameSite.noneRequiresSecure", true);
