@@ -2,16 +2,16 @@
 icon-theme='Adwaita'
 color-scheme='prefer-light'
 gtk-theme='Adw'
-font-name='Sans 11'
-document-font-name='Serif 11'
+font-name='Sans 10.5'
+document-font-name='Serif 10.5'
 font-hinting='slight'
 font-antialiasing='rgba'
 cursor-theme='Adwaita'
 clock-show-weekday=true
-monospace-font-name='Monospace 11'
+monospace-font-name='Monospace 10.5'
 clock-format='12h'
 clock-show-weekday=true
-text-scaling-factor=1.14
+text-scaling-factor=1.17
 
 [org/gnome/shell]
 favorite-apps=['org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'com.github.neithern.g4music.desktop', 'org.gnome.Calendar.desktop', 'org.gnome.Fractal.desktop', 'org.gnome.Geary.desktop', 'org.gnome.Console.desktop', 'org.gnome.Builder.desktop', 'org.gnome.Software.desktop', 'org.gnome.Settings.desktop']
