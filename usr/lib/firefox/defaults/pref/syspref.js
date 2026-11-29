@@ -95,7 +95,7 @@ pref("apz.gtk.pangesture.delta_mode", 2);
 
 // Lock font settings
 pref("browser.display.use_document_fonts", 0, locked);
-pref("browser.display.os-zoom-behavior", 0, locked);
+pref("browser.display.os-zoom-behavior", 2, locked);
 pref("font.default.x-western", "sans-serif", locked);
 pref("font.name.sans-serif.x-western", "sans-serif", locked);
 pref("font.name.serif.x-western", "sans-serif", locked);
