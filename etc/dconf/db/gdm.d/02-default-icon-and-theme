@@ -1,13 +1,14 @@
 [org/gnome/desktop/interface]
 icon-theme='Adwaita'
 color-scheme='prefer-light'
-font-name='Sans 12'
-document-font-name='Sans 12'
+gtk-theme='Adw'
+font-name='Sans 10'
+document-font-name='Serif 10'
 font-hinting='slight'
 font-antialiasing='rgba'
 cursor-theme='Adwaita'
 clock-show-weekday=true
-monospace-font-name='Monospace 12'
+monospace-font-name='Monospace 10'
 clock-format='12h'
 clock-show-weekday=true
 
@@ -17,14 +18,8 @@ favorite-apps=['org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'com
 [org/gnome/Console]
 theme='auto'
 
-[org/gnome/builder/terminal]
-font-name='Monospace 12'
-
 [org/gnome/desktop/interface]
 accent-color='pink'
-
-[org/gnome/Ptyxis]
-font-name='Monospace 12'
 
 [org/gnome/system/smb]
 display-mode='merged'

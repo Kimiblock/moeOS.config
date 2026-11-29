@@ -3,7 +3,7 @@ remember-mount-password=true
 
 [org/gnome/desktop/wm/preferences]
 resize-with-right-button=true
-titlebar-font='Sans, Regular 12'
+titlebar-font='Sans, Regular 10'
 focus-new-windows='strict'
 
 [org/gnome/mutter]
