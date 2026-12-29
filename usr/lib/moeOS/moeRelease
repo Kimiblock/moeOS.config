@@ -14,13 +14,6 @@ function main() {
 	replace "/usr/share/moeOS-Docs/avahi-daemon.conf" "/etc/avahi/avahi-daemon.conf"
 	replace "/usr/share/moeOS-Docs/bluez/main.conf" "/etc/bluetooth/main.conf"
 	replace "/usr/share/moeOS-Docs/wireless-regdom" "/etc/conf.d/wireless-regdom"
-	replace "/usr/share/moeOS-Docs/libreoffice/sofficerc" "/etc/libreoffice/sofficerc"
-	replace \
-		"/usr/share/moeOS-Docs/mkinitcpio.d/linux-zen.preset" \
-		"/etc/mkinitcpio.d/linux-zen.preset"
-	replace \
-		"/usr/share/moeOS-Docs/mkinitcpio.conf" \
-		"/etc/mkinitcpio.conf"
 
 	replace "/usr/share/moeOS-Docs/nsswitch-bak.conf" "/etc/nsswitch.conf"
 
@@ -97,7 +90,6 @@ function main() {
 	ln -sfr \
 		/run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 	plymouth-set-default-theme moe-next
-	/usr/lib/moeOS/patch-chromium 2>/dev/null &
 	flatpak remote-add \
 		--if-not-exists \
 		flathub https://dl.flathub.org/repo/flathub.flatpakrepo
