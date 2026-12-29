@@ -89,6 +89,11 @@ function main() {
 	systemctl --global \
 		enable \
 		snotify moeOS-setup moeOS-autoColor
+
+	systemctl --global \
+		enable
+		back-limit || true
+
 	ln -sfr \
 		/run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 	plymouth-set-default-theme moe-next
