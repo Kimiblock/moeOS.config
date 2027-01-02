@@ -88,7 +88,6 @@ function main() {
 			systemd-resolved \
 			systemd-resolved-varlink.socket \
 			systemd-resolved-monitor.socket
-		systemctl mask systemd-resolved
 		rm /etc/resolv.conf
 		touch /etc/resolv.conf
 	fi
