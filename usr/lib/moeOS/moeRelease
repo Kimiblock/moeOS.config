@@ -37,7 +37,6 @@ function main() {
 		moeOS-fstrim.timer &
 
 	systemctl unmask \
-		systemd-resolved \
 		moeOS-scheduler.service \
 		moeOS-cgtproxy \
 		moeOS-cgproxy \
@@ -45,7 +44,6 @@ function main() {
 		nvidia-hibernate &
 
 	systemctl enable \
-		systemd-resolved \
 		rtkit-daemon \
 		NetworkManager-wait-online \
 		chronyd \
@@ -84,6 +82,12 @@ function main() {
 	systemctl --global \
 		enable \
 		back-limit || true
+
+	if [[ "$(realpath /etc/resolv.conf)" = /run/systemd/resolve/stub-resolv.conf ]]; then
+		systemctl disable --now systemd-resolved
+		rm /etc/resolv.conf
+		touch /etc/resolv.conf
+	fi
 
 	ln -sfr \
 		/run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
