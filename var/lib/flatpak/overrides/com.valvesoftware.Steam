@@ -1,3 +1,0 @@
-[Context]
-devices=input;dri
-filesystems=!xdg-music;!xdg-pictures;!xdg-run/app/com.discordapp.Discord
