@@ -83,14 +83,15 @@ function main() {
 		enable \
 		back-limit || true
 
-	if [[ "$(realpath /etc/resolv.conf)" = /run/systemd/resolve/stub-resolv.conf ]]; then
-		systemctl disable --now systemd-resolved
+	if [[ "$(realpath /etc/resolv.conf)" = "/run/systemd/resolve/stub-resolv.conf" ]]; then
+		systemctl disable --now \
+			systemd-resolved \
+			systemd-resolved-varlink.socket \
+			systemd-resolved-monitor.socket
+		systemctl mask systemd-resolved
 		rm /etc/resolv.conf
 		touch /etc/resolv.conf
 	fi
-
-	ln -sfr \
-		/run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 	plymouth-set-default-theme moe-next
 	flatpak remote-add \
 		--if-not-exists \
